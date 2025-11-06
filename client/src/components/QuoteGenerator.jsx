@@ -16,7 +16,7 @@ function QuoteGenerator() {
     setError(null);
     try {
       // Calls the backend endpoint defined in server.js
-      const response = await axios.get('/api/quote');
+      const response = await axios.get('https://infohub-backend-zhsw.onrender.com/api/quote');
       setQuote(response.data);
     } catch (err) {
       setError(err.response?.data?.error || 'Failed to fetch quote');

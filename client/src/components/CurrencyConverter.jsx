@@ -24,7 +24,7 @@ function CurrencyConverter() {
     setError(null);
     try {
       // Passes the amount to the backend API via query parameter
-      const response = await axios.get(`/api/currency?amount=${amount}`);
+      const response = await axios.get(`https://infohub-backend-zhsw.onrender.com/api/currency?amount=${amount}`);
       setConversion(response.data);
     } catch (err) {
       setError(err.response?.data?.error || 'Failed to fetch conversion');

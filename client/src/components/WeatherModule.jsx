@@ -38,7 +38,7 @@ function WeatherModule() {
 
       try {
         // NOTE: Changed to the /api/weather-summary endpoint to include the Gemini summary
-        const response = await axios.get(`/api/weather-summary?city=${selectedLocation}`);
+        const response = await axios.get(`https://infohub-backend-zhsw.onrender.com/api/weather-summary?city=${selectedLocation}`);
         setWeather(response.data);
       } catch (err) {
         // Handle both network errors and server-side custom error messages
